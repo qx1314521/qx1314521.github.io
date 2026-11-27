@@ -4,80 +4,225 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="qx1314521 的个人网站">
-<title>qx1314521 | 个人主页</title>
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="仟萧的个人空间，记录兴趣、作品与生活。">
+<title>仟萧 | 个人空间</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-  font-family:Arial,"Microsoft YaHei",sans-serif;
-  background:#0b1020;color:#fff;
-  min-height:100vh;
-  display:flex;align-items:center;
-  justify-content:center;padding:25px;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-.container{width:100%;max-width:650px;text-align:center}
-.avatar{
-  width:105px;height:105px;border-radius:50%;
-  margin:0 auto 22px;
-  background:linear-gradient(135deg,#00d4ff,#8758ff);
-  display:flex;align-items:center;justify-content:center;
-  font-size:40px;font-weight:bold;
-  box-shadow:0 0 35px #2679ff66;
+
+body {
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 0%, #182c50 0%, transparent 55%),
+    #0b1020;
+  color: #fff;
+  min-height: 100vh;
+  padding: 45px 20px;
 }
-h1{font-size:32px;margin-bottom:12px}
-.tag{color:#65cfff;font-size:14px;letter-spacing:3px}
-.intro{
-  color:#aab5ce;line-height:1.9;
-  margin:25px auto;max-width:480px;
+
+.container {
+  width: 100%;
+  max-width: 680px;
+  margin: auto;
+  text-align: center;
 }
-.card{
-  background:#ffffff0a;border:1px solid #ffffff18;
-  border-radius:16px;padding:22px;
-  margin:16px 0;text-align:left;
+
+.avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  margin: 0 auto 24px;
+  background: linear-gradient(135deg, #00d4ff, #8758ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: bold;
+  box-shadow: 0 0 38px #2679ff55;
+  border: 3px solid #ffffff20;
 }
-.card h2{font-size:18px;margin-bottom:12px;color:#75cfff}
-.card p{color:#b8c3d9;line-height:1.8;font-size:14px}
-.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:25px 0}
-.links a{
-  color:white;text-decoration:none;padding:12px 22px;
-  border:1px solid #477bba;border-radius:25px;
-  background:#17365a;
+
+.tag {
+  color: #65cfff;
+  font-size: 12px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
 }
-.links a:hover{background:#245b91}
-footer{color:#65718a;font-size:12px;margin-top:35px}
+
+h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  color: #8fa6ca;
+  font-size: 14px;
+}
+
+.intro {
+  color: #aab5ce;
+  line-height: 2;
+  margin: 26px auto 32px;
+  max-width: 490px;
+  font-size: 15px;
+}
+
+.card {
+  background: rgba(255,255,255,0.045);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 17px;
+  padding: 23px;
+  margin: 17px 0;
+  text-align: left;
+  transition: border-color .25s, background .25s;
+}
+
+.card:hover {
+  background: rgba(255,255,255,0.07);
+  border-color: #438bcb80;
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 14px;
+  color: #75cfff;
+}
+
+.card p {
+  color: #b8c3d9;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.project {
+  padding: 15px;
+  border-radius: 12px;
+  background: #ffffff08;
+  margin-top: 12px;
+}
+
+.project h3 {
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.project p {
+  font-size: 13px;
+}
+
+.links {
+  display: flex;
+  gap: 13px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border: 1px solid #477bba;
+  border-radius: 25px;
+  background: #17365a;
+  font-size: 14px;
+  transition: .25s;
+}
+
+.links a:hover {
+  background: #245b91;
+  box-shadow: 0 0 18px #2679ff55;
+}
+
+footer {
+  color: #65718a;
+  font-size: 12px;
+  margin-top: 42px;
+  line-height: 2;
+}
+
+@media(max-width:480px) {
+  body { padding: 35px 16px; }
+  h1 { font-size: 29px; }
+  .card { padding: 20px; }
+}
 </style>
 </head>
+
 <body>
 <main class="container">
-  <div class="avatar">QX</div>
-  <div class="tag">WELCOME TO MY WEBSITE</div>
-  <h1>你好，我是 qx1314521</h1>
+
+  <div class="avatar">仟萧</div>
+
+  <div class="tag">WELCOME TO MY WORLD</div>
+
+  <h1>你好，我是仟萧</h1>
+
+  <p class="subtitle">探索 · 创造 · 分享</p>
+
   <p class="intro">
-    欢迎来到我的个人网站。<br>
-    这里记录我的兴趣、生活、作品与探索。
+    欢迎来到我的个人空间。<br>
+    这里记录我的兴趣、想法、作品与成长。<br>
+    很高兴你能来到这里。
   </p>
 
   <section class="card">
     <h2>👋 关于我</h2>
-    <p>这是我的个人空间，未来我会在这里分享自己的想法、经历和成长。</p>
+    <p>
+      我是仟萧，一个喜欢探索新事物的人。
+      这里是属于我的个人空间，
+      记录生活中的灵感与值得分享的内容。
+    </p>
   </section>
 
   <section class="card">
-    <h2>🚀 我的兴趣</h2>
-    <p>科技 · 网络 · 游戏 · 编程 · 探索新事物</p>
+    <h2>🚀 兴趣爱好</h2>
+    <p>
+      科技 · 网络 · 游戏 · 编程 · 数码 · 探索
+    </p>
   </section>
 
   <section class="card">
     <h2>💻 我的作品</h2>
-    <p>这里将来会展示我的项目和个人创作，敬请期待。</p>
+
+    <div class="project">
+      <h3>个人网站</h3>
+      <p>这是我的第一个个人网站，未来会持续更新。</p>
+    </div>
+
+    <div class="project">
+      <h3>更多作品</h3>
+      <p>新的想法与项目，正在准备中，敬请期待。</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>📬 联系我</h2>
+    <p>
+      欢迎通过 GitHub 查看我的项目与动态。
+    </p>
   </section>
 
   <div class="links">
-    <a href="https://github.com/qx1314521">GitHub</a>
-    <a href="https://github.com/qx1314521?tab=repositories">我的项目</a>
+    <a href="https://github.com/qx1314521" target="_blank" rel="noopener">
+      GitHub
+    </a>
+    <a href="https://github.com/qx1314521?tab=repositories" target="_blank" rel="noopener">
+      我的项目
+    </a>
   </div>
 
-  <footer>© 2026 qx1314521 · Made with passion</footer>
+  <footer>
+    © 2026 仟萧 · All Rights Reserved.<br>
+    Made with passion.
+  </footer>
+
 </main>
 </body>
 </html>
